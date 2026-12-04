@@ -86,7 +86,7 @@ async function fetchFile(name) {
         bytes = Buffer.from(await res.arrayBuffer());
         break;
       } catch (error) {
-        if (attempt === 4) throw new Error(`download failed for ${name}: ${error}`);
+        if (attempt === 4) throw new Error(`download failed for ${name}`, { cause: error });
         await new Promise((r) => setTimeout(r, 1000 * attempt));
       }
     }

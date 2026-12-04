@@ -108,7 +108,13 @@ describe("boundaries", () => {
     const out = mkdtempSync(path.join(tmpdir(), "modelshift-out-"));
     const result = runCli(["compare", "--manifest", manifest, "--out", out]);
     expect(result.status).toBe(1);
-    expect(readdirSync(out).sort()).toEqual(["ci.txt", "gate.html", "gate.json", "summary.txt"]);
+    expect(readdirSync(out).sort()).toEqual([
+      "ci.txt",
+      "gate.html",
+      "gate.json",
+      "metrics.json",
+      "summary.txt",
+    ]);
     rmSync(out, { recursive: true, force: true });
   });
 

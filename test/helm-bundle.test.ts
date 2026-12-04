@@ -142,4 +142,36 @@ describe("HELM Lite recorded bundle", () => {
     expect(html).toContain("&lt;img src=x onerror=");
     expect(html).toContain("&lt;script&gt;fetch");
   });
+
+  it("detects every seeded critical change and permits the unchanged candidate", () => {
+    const model = "openai/gpt-4-0613";
+    const clean = compareBundle(bundle, { baseline: model, candidate: model });
+    expect(clean.decision).toBe("pass");
+    expect(clean.counts.passing + clean.counts.continuouslyFailing).toBe(140);
+    let seeded = 0;
+    let detected = 0;
+    for (const id of critical) {
+      const report = compareBundle(bundle, {
+        baseline: model,
+        candidate: model,
+        transform: {
+          recording: (side, caseId, rec) =>
+            side === "candidate" && caseId === id
+              ? { ...rec, output: { answer: "seeded-change", completion: "seeded-change" } }
+              : rec,
+        },
+      });
+      const baselinePassed = clean.cases.find((item) => item.caseId === id)?.outcome === "passing";
+      if (!baselinePassed) {
+        // A case the baseline already fails cannot regress; it must not be reported as new.
+        expect(report.decision).toBe("pass");
+        continue;
+      }
+      seeded += 1;
+      if (report.decision === "block" && report.criticalRegressions[0]?.caseId === id)
+        detected += 1;
+    }
+    expect(seeded).toBe(14);
+    expect(detected).toBe(14);
+  });
 });

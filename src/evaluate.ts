@@ -128,7 +128,8 @@ export function evaluateSuite(suite: LoadedSuite): GateReport {
     baselineVersion: suite.manifest.baselineVersion,
     candidateVersion: suite.manifest.candidateVersion,
     retriesConfigured: suite.manifest.retries,
-    units: "Money is integer cents. Counts are cases. Contract comparisons are exact.",
+    units:
+      "Counts are cases. Contract comparisons are exact. Money fields, where a suite has them, are integer cents.",
     limitations:
       "The gate reads recorded outputs, or the explicit local provider. It does not call a hosted model, grade prose, or run tools.",
     recovery: suiteRecovery(decision),
@@ -150,7 +151,8 @@ export function quarantinedReport(manifestPath: string, reasons: string[]): Gate
     baselineVersion: "",
     candidateVersion: "",
     retriesConfigured: 0,
-    units: "Money is integer cents. Counts are cases. Contract comparisons are exact.",
+    units:
+      "Counts are cases. Contract comparisons are exact. Money fields, where a suite has them, are integer cents.",
     limitations:
       "The gate reads recorded outputs, or the explicit local provider. It does not call a hosted model, grade prose, or run tools.",
     recovery: suiteRecovery("quarantined"),
