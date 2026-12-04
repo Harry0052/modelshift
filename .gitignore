@@ -3,3 +3,4 @@ dist/
 reports/
 *.tsbuildinfo
 .DS_Store
+data/raw/

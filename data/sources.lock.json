@@ -1,0 +1,397 @@
+{
+ "source": "https://storage.googleapis.com/storage/v1/b/crfm-helm-public/o/…/lite/benchmark_output/runs/v1.0.0/",
+ "files": {
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "403f21d36e3e0c0cf64267d39c46ea24727f1d0d2a57916fff9e854686ac38ff",
+   "bytes": 676668
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "a8e4dcfa68c496a67ba1eb488ca7e3f1f5ba10b3f825b5b47ebadde226f0d782",
+   "bytes": 592817
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "d621520b0feaf6daaa898b0ad88fb75fad6c0e57a7bf87cb0a17a824352d66fe",
+   "bytes": 645122
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "5ac4da17c48d21908eefb1b60abab11c11ced3b94b4c5f3911a852d0bfd694ea",
+   "bytes": 676649
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "839af45d865f60ef629ea40c61b2d2c0b1c95e729c957dedc7cb41aa8b861817",
+   "bytes": 651596
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "bf74a99643e789cda66d353c0a1c0e83dbd3ded78c1dac6fb8287f3eff08aa53",
+   "bytes": 634554
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "a5ed7f5ea1e5935000f292c19ac5cd12bc816454bb50b40bd269ebe66ec25de9",
+   "bytes": 656737
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "47a477b59ebd7eec81556ac5049904e686323a7b2cf91fef1171fe383b5d4363",
+   "bytes": 623466
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "5271bff3410355b92beeac75668c097cf45bc15c00478f3f6f326c3b7ef220ae",
+   "bytes": 650964
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "f05c52937c55fd95939acaf0ff64a60447e15559a1daa5c54000195534d9c12c",
+   "bytes": 606617
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "d3cbd89cff9ca8f879a034fe7b3010e8fb62a52caa93a7a7d3599c35b8879935",
+   "bytes": 602606
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "7840551bd6ae6562eb3a50c8797944e32b156dcb6888076cf1a91c238d846ec7",
+   "bytes": 610082
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "83e86ae8b558f86ceb64b6a6ba33aa402dea6f546b56f3382686a0ddce6e928e",
+   "bytes": 38700
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "ea3791cec1219ba478e674ef6dabc812e4242d03a3d55e21eb94ea2b75d57bed",
+   "bytes": 38697
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "571ab7fc1ed900b928c7e3df26d5df77800bb1d4f1e8a5a69f14a90b987eb9ff",
+   "bytes": 38690
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "2f55b76e9314b681008a30831cedcc403c792fa01c898b50b394c5665b126393",
+   "bytes": 38686
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "14468fce91064a85efb30392341cd50d39c9dceb4e7a394c32502cea1a8ee40e",
+   "bytes": 592160
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "da84c74363e4af38b132c35bb8d6758db5dc5ff1bd6f55eb8e49d6034deddab9",
+   "bytes": 38713
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "71e9f636974f86a5e5dd57163b99a95525ca1331021c6932d12ba87f6adb1d21",
+   "bytes": 38887
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "06e383cb972132dce2570ff91563f07c6d7163b9dc97c9f1e1a246f8b36e7158",
+   "bytes": 38783
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "73e97b21d4237d936a554144bf916ada28222b0923504443a4074663b300fdb7",
+   "bytes": 38141
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "b6190c43fe700fccda30e836f83c81f37f69ec359352d7e6121516cdd0067225",
+   "bytes": 38945
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "41860a69edbeeaa5897de35aba775af2fe52de8b64fc34c248bdbd77662c6f87",
+   "bytes": 38883
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "e3dca6ec21311461015ecc1330d6202f14d02897760402ae6a37d26eddc4e724",
+   "bytes": 38797
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "dd56af0b061ebd27c2141ab7e2f50d1fedd55e652bc7f38ef6becc4a798e9895",
+   "bytes": 39352
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "04fd54ce66c6060d8f7899aa1e4ebd2aa33481245fa479e8ce0c812805a5f3d8",
+   "bytes": 38902
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "7e4c40a8edae7260f043a054e90e377e6b1dd148369c5d96e741afcfc8c51cd2",
+   "bytes": 39349
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "1f45cf29e3633df562158f1958e2c6db8da32ca2d4dd63fada3793436c42f702",
+   "bytes": 38926
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "3189a70a22b6c57e95c6d7c3eeb427e9c9442344174172000bd2fd351646a8da",
+   "bytes": 39255
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "6a597a7db5e763d65c09ab32523e7562e497613bb2e73b6fac971aad6389fefa",
+   "bytes": 39289
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "5e985c51c94f75e467ea523015ec64eda4b6558f6336b699cc7b3161d43e01b2",
+   "bytes": 39249
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "13da1fe7bb89f2ed048aa5b7fd85215134f9a7660e2faa5270824cade6624058",
+   "bytes": 39376
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "02dcb863ce900dba05701b9150e4327b5728a163eb0648313b1454493c93c233",
+   "bytes": 39472
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "e6bc05884783d3a3fa2a61a1e5863f2c5bed8d633c3f9104c025c8c1df838e98",
+   "bytes": 37823
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "9178808945eef6d40eb975da474924921b3a3bc2497531f96e029251d6aa1520",
+   "bytes": 39421
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "bdbd4eac3b2679908e614867d40903541122956f03e85e47f17f0027e30a602b",
+   "bytes": 39364
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "42582f877fb5ffde0905f32259123475e1a12cc9703afaf3d716f73a42c1b63a",
+   "bytes": 39361
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "7b6127211e6dc7bf1e227db7f3373c707f8f5245dee9ea9baa3f102d604762a5",
+   "bytes": 39361
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "cf992f9b6ce7be354c4e43e82425486263fbc01ef5ac1825a4feba17796f69ec",
+   "bytes": 39466
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "ca232c4c6475bdd3b9d396995040c5d7bf3131005afa95a1194b4d4487d29b5a",
+   "bytes": 41690
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "4d131141192597d5b4d0f47e53c5f15876cf06ad5c4ef31ae9b23917a7d4fb1e",
+   "bytes": 41577
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "fc64d3f0d09afc42fbf68231d48f734bda1e43ca3339ee436266ebe70cc92428",
+   "bytes": 41693
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "9bb89ccfd7a5ae212f7ab5af1976d76b2d63e8a7e18959759a3cb2dd068864e2",
+   "bytes": 41588
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "e3996bdc672ff47243f712bc57e34758a008f1dd376ef8b4251b671e461322a6",
+   "bytes": 41602
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "faa54cd4656f4cc271a86d5da5fbb03d753926d5c9c4c2fd14948e8ecadfe0db",
+   "bytes": 41563
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "c24a6e9114daca9fc5a20f8fb1476b55dfac5e06cd109b99c03f04b6a82c0dbf",
+   "bytes": 41576
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "7596433b676326cdb1896e0629a3702c8a57d3552a351dab9f0a408f1e1f8046",
+   "bytes": 41547
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "f3ddac469f267d9c9185a8ada039667908351aebcaa1765055a12d1fab33627c",
+   "bytes": 41816
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "27f9131c9c28c7438108ecd9165401b3f9a461c26a4bbf5cb7ff30463b5f9ad6",
+   "bytes": 41748
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "d5a7f815048611437b54785cee68c0fc6580ebde784fe2f14f824104a130d5f9",
+   "bytes": 41589
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "664d8f91f006d89b3f5c64bf883105998396bf665abf6fb435da0eba347e4aea",
+   "bytes": 41764
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "7594e3b6efa165dbf9bb62e6f2053e74cd50f6c00d021ac32d5cbdfdfd8b515c",
+   "bytes": 48716
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "da7cd5d505298f346735bf5d502767ace8e39f3afb830e66b733e27a5c84fa7b",
+   "bytes": 48254
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "97b07967e54a1f7ede8d1db83a4eceb6d557fd1b58b1e0ac97fcfb87e21cc507",
+   "bytes": 48709
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "61dd9f0a8d45dcb99fd92eb85d1a6c3c92b48df3b85e35cc344da14633760c13",
+   "bytes": 41822
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "b3f82f370f9d846d81a81cdf9ec93faf837e619b89a37bfd454ffddd5589f9f1",
+   "bytes": 48346
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "17097982443a18f2960b542dca159e55f16f80b3cc1673eee02615b0360249e2",
+   "bytes": 48502
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "9a00ad9e3c6307bafd846f4ac0cc8e08fb8a6f7608b3cdc9ac9ba5408e690d42",
+   "bytes": 48346
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "a173a5ac87e9a12590a82baaa6cdcfc06fadc06eda4f46cb90dcfedb1c8f7d6a",
+   "bytes": 48092
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "9b530bbe16672e44564cedef188d7af81e1aaf777eec59d4a55cbba672f0c6d4",
+   "bytes": 48482
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "8cf084b2f200be87efcfb8cb0f68c91f3f5d5c24d0dc2d59405d8f189268f6dd",
+   "bytes": 48631
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "3fd0c8d90b0a1438a0b68e5f2e8045527e3f3e01dd2a8af7f082d4e41a30a931",
+   "bytes": 48439
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "1ba3e0ee19c10ba2447462af4717ea68f2d46272a836bf4eb00260e000e9971a",
+   "bytes": 48991
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "27e8c6401628cb81a5c1bdfabbe5171448dcab18e2e31e1ea89b3715e12acfd7",
+   "bytes": 48566
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "8087becd9baa6df5072e62c6ccd83c3cf044b36d4f725a0548a0b05467219d5f",
+   "bytes": 43045
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "4750f4e92036169f8cfd4759f83d5d266101537a5d544ffdd32cab37855a4a19",
+   "bytes": 43043
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "2ae3808da48fae12b73db2a46df0f271b43493767da0bb9425c00210fdfaba07",
+   "bytes": 42978
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "34ad10ae1dea6829fed3886b3ce31d6d35d90a40a35aeaee7849ac11d4b3d312",
+   "bytes": 48400
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "cf8f795b496a92aba4b97678f1cfa83e42d3da08ccf3d6165cb866ce436c9e13",
+   "bytes": 42905
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "f0badc0e680de4f6d2ab4964081381ee4cd1a83c2c57d54bfc9ac081aff2dd8a",
+   "bytes": 42980
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "5f8e536ea9cd74d2e3cddc687bef5f8c0364f7614175d808cf24a16d00f35588",
+   "bytes": 43058
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "2aa169ea1b363ed7610e5ef09b326e70b2c3fddc0ea8b7bb5dbc5394fc249a04",
+   "bytes": 43051
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "c13a382a490eb56d8d23a955725da0340365e5b32365f66fc8e2293cbf24b03c",
+   "bytes": 43194
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "5db65263cbfc46a3fa276af9bb291f764d2a0e02cdd08a50397c1006194a5931",
+   "bytes": 43079
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "5f3dceb2a3efb603706aea3d7e5fe77e5a7eea6867107727fa22d995b1ec3ae6",
+   "bytes": 43018
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "bb7b7332639d0cd14bf9bc1cb4e7bb87a6cd572b92e1868aa330186652bb7e31",
+   "bytes": 43182
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "1fab7323b81f168f4c80abbbfb0152d77fb6e6dd7e5e1910e1549c368ccea926",
+   "bytes": 43174
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=anthropic_claude-instant-v1/display_predictions.json": {
+   "sha256": "50a72e6b158ea0b6cddd7a49c27b45461bd8fca0262886bac287f0057cdd9b43",
+   "bytes": 180280
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "704d0d723b8fd9348cc787f88ce3e775add0b23a2622b29115b5dc708c51dda2",
+   "bytes": 43089
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=anthropic_claude-v1.3/display_predictions.json": {
+   "sha256": "a84259e4df42aadf0ad65675a73e6b133dbd683175fe26aa28f6933c8385f0d6",
+   "bytes": 180133
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=anthropic_claude-2.0/display_predictions.json": {
+   "sha256": "5c0e5b11afa035396dad82423d0486ff868bdf8c2a53130e460f22e4a4999d0e",
+   "bytes": 180176
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=anthropic_claude-2.1/display_predictions.json": {
+   "sha256": "ad91590dead9c9c4cfcb09ab7dc1fab8aee923de43d16ff0384cf250de55dab8",
+   "bytes": 180105
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=anthropic_claude-instant-1.2/display_predictions.json": {
+   "sha256": "fc755d0805fdc751507ec280c846674bd7b618cb2630d16fa8ef815cc9eeeed8",
+   "bytes": 180284
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=openai_gpt-4-0613/display_predictions.json": {
+   "sha256": "87fb6bb99faa61b08927aec31179f1e50aa8a046a80dfaf8441f5448c8248519",
+   "bytes": 180450
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=openai_gpt-4-1106-preview/display_predictions.json": {
+   "sha256": "a2c1fb4e60e0e938908b238a7d0004212635fda0146a78ed6a7454af1417bfbf",
+   "bytes": 180164
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=openai_gpt-3.5-turbo-0613/display_predictions.json": {
+   "sha256": "bb4cc76e96d1871b6ac6ac8cbd9f7576f721abdca27fae86dca94770b7ab838b",
+   "bytes": 180372
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=openai_text-davinci-003/display_predictions.json": {
+   "sha256": "64a62bd84bcb2c86239d51eb5fb0496ddb26a35a013d9ee01ce425d37e43bcde",
+   "bytes": 181062
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=openai_text-davinci-002/display_predictions.json": {
+   "sha256": "3491675408efe29ae58717b4f168f2d0127f550ec003fd89bb29db317d122348",
+   "bytes": 181078
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=meta_llama-2-70b/display_predictions.json": {
+   "sha256": "723e32028cefcbb6932fe2cce28b90d54956202f84ced0e08bda2ab03b3ede28",
+   "bytes": 180325
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=writer_palmyra-x-v3/display_predictions.json": {
+   "sha256": "a43e29ae39b6a8037ee94d0bd4431cf8cbf52a602831b7346d3bccf4883ef875",
+   "bytes": 180688
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=writer_palmyra-x-v2/display_predictions.json": {
+   "sha256": "2ab77dabe15a2b488c51bb438cd654415b337af3ace0ce1060b9cd9a2c6aa0e6",
+   "bytes": 180982
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=college_chemistry,method=multiple_choice_joint,model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "20d2cb76778da654092dc73e302ce6113b78e37efae5f76493548cce7b9440d6",
+   "bytes": 423136
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=computer_security,method=multiple_choice_joint,model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "dc0970d2633e8f9c578fab21c79c8cb5e32807c458c81ca9ec44b6f0519f7a9a",
+   "bytes": 419605
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=econometrics,method=multiple_choice_joint,model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "d22a3ed1429dc89ed79da192e1a72310092f400ec34bfbdd959c685ddeffa878",
+   "bytes": 581831
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "d3ac13ef512001e23fb36752a904f8774c2cd76477b6a87a2d74a40cf3128fba",
+   "bytes": 480330
+  },
+  "lite/benchmark_output/runs/v1.0.0/gsm:model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "ac459c28177b4e64e28a980b8ad2e4b46816a74885fb0a8869b8ec32083ef378",
+   "bytes": 19990842
+  },
+  "lite/benchmark_output/runs/v1.0.0/mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "85a65a67177bb1f8031067266ae8b43570271fa6dc09dc5cbc3e625324fe00ed",
+   "bytes": 357551
+  },
+  "lite/benchmark_output/runs/v1.0.0/commonsense:dataset=openbookqa,method=multiple_choice_joint,model=openai_gpt-4-0613/scenario_state.json": {
+   "sha256": "5a2d112715fc2fcd5ae0eb701feec04d787167700b00f94c75d27fe361670255",
+   "bytes": 1493165
+  }
+ }
+}

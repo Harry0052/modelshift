@@ -139,7 +139,7 @@ export function evaluateSuite(suite: LoadedSuite): GateReport {
   };
 }
 
-function quarantinedReport(manifestPath: string, reasons: string[]): GateReport {
+export function quarantinedReport(manifestPath: string, reasons: string[]): GateReport {
   return {
     schemaVersion: "1",
     tool: "modelshift",
