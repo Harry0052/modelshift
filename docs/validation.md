@@ -1,5 +1,37 @@
 # Validation
 
+## Part A: real recorded data (HELM Lite)
+
+Everything below was run on 2026-12-04 against `data/bundle/helm-lite.json` (140 cases, 13 model revisions, sources and licenses in `docs/data-sources.md`).
+
+| Check | Result | Where |
+| --- | --- | --- |
+| Answer extraction versus HELM's published per-completion metric (`final_number_exact_match` or `exact_match`), over every completion of every model, not only the 140 cases | 26,871 of 26,871 agree | `scripts/fetch-data.mjs` output, asserted in `test/helm-bundle.test.ts` |
+| Input hash of every case recomputes to the pinned value | 140 of 140 | `test/helm-bundle.test.ts` |
+| Seeded critical change (the candidate's critical answer replaced) detected, with the critical case named in `criticalRegressions` | 14 of 14 (the 15th critical case is one the baseline already fails, so it is correctly not a regression) | `test/helm-bundle.test.ts` |
+| Unchanged candidate | `pass`, 140 cases accounted for | same |
+| Missing critical recording | `insufficient_evidence`, 1 inconclusive, 0 critical regressions | same |
+| Changed input byte | `quarantined`, exit 3 | same |
+| Timeout with 3 attempts and `retries=2` | `inconclusive`, reason `candidate timeout after 3 attempts; retries configured 2` | same |
+| Model text with `<img onerror>` and `<script>` in an exported report | escaped, 0 live tags | same |
+| Repeat runs (4) of the same pair | byte-identical JSON | same |
+| All 156 ordered pairs of the 13 models | 140 block, 16 pass | computed with `compareBundle` on 2026-12-04 |
+
+Headline pairs, all from recorded outputs:
+
+| Baseline to candidate | Decision | Newly failing | Fixed | Critical regressions |
+| --- | --- | --- | --- | --- |
+| gpt-4-0613 to gpt-4-1106-preview | block | 20 | 3 | 3 |
+| claude-2.0 to claude-2.1 | pass | 8 | 7 | 0 |
+| claude-instant-v1 to gpt-4-0613 | block | 6 | 25 | 1 (19 cases better overall) |
+| claude-instant-v1 to claude-instant-1.2 | pass | 0 | 0 | 0 (40 continuously failing) |
+
+Not measured: the extraction rule was checked against HELM's scoring, not against a human reading of each completion. Timeouts and provider errors do not occur in the HELM recordings (19 completions are empty strings and are scored as failing answers); the timeout and missing-recording paths are exercised on damaged copies of the data and are labelled as such in the demo.
+
+## Part B: engine test vectors (hand-written)
+
+The sections below use the small suite in `fixtures/valid`. It is a hand-written test vector for engine edge cases, not data, and it is not shown as data anywhere in the demo or README.
+
 Access date: 2026-11-23. The checks below use the hand-authored suite in `fixtures/valid`. It is a synthetic fixture, not a production log and not an external dataset. Money is integer cents. Equality is exact. There is no numeric tolerance.
 
 ## Environment
