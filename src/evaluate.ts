@@ -1,4 +1,3 @@
-import path from "node:path";
 import { checkContract, type ContractResult, type FieldResult } from "./assertions.js";
 import { GateError } from "./errors.js";
 import type { LoadOptions } from "./load.js";
@@ -145,7 +144,7 @@ function quarantinedReport(manifestPath: string, reasons: string[]): GateReport 
     schemaVersion: "1",
     tool: "modelshift",
     toolVersion,
-    suiteId: path.basename(manifestPath),
+    suiteId: manifestPath.split(/[\\/]/).pop() ?? manifestPath,
     decision: "quarantined",
     exitCode: 3,
     baselineVersion: "",
@@ -409,5 +408,7 @@ function compareEvidence(left: CaseEvidence, right: CaseEvidence): number {
 
 function relativeEvidence(rootDir: string, filePath: string): string {
   if (filePath.startsWith("local-provider:")) return filePath;
-  return path.relative(rootDir, filePath).split(path.sep).join("/");
+  const root = rootDir.replaceAll("\\", "/").replace(/\/$/, "");
+  const file = filePath.replaceAll("\\", "/");
+  return file.startsWith(`${root}/`) ? file.slice(root.length + 1) : file;
 }

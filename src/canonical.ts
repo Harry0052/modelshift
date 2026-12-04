@@ -1,7 +1,9 @@
-import { createHash } from "node:crypto";
+import { sha256 as nobleSha256 } from "@noble/hashes/sha2.js";
+import { bytesToHex } from "@noble/hashes/utils.js";
 
-export function sha256(content: string | Buffer): string {
-  return createHash("sha256").update(content).digest("hex");
+export function sha256(content: string | Uint8Array): string {
+  const bytes = typeof content === "string" ? new TextEncoder().encode(content) : content;
+  return bytesToHex(nobleSha256(bytes));
 }
 
 export function canonicalStringify(value: unknown): string {
