@@ -10,11 +10,11 @@ npm test
 npm run demo
 ```
 
-`npm test` builds the TypeScript and runs Vitest. `npm run format:check` checks the Prettier layout used by CI.
+`npm test` builds the TypeScript and runs Vitest. `npm run lint` runs ESLint and the Prettier check used by CI.
 
 ## Fixtures
 
-Sample cases are original and hand-authored. Do not add production prompts, provider credentials, personal data, or third-party datasets. If you change an input, update its `inputSha256` and `fixtures/FIXTURE-MANIFEST.json`. The expected gate result is explained in `fixtures/oracle/calculations.md`.
+The files in `fixtures/valid` are hand-written engine test vectors, not data. Real recorded data comes only from `scripts/fetch-data.mjs` (see `docs/data-sources.md`). Do not add production prompts, provider credentials, personal data, or third-party datasets. If you change an input, update its `inputSha256` and `fixtures/FIXTURE-MANIFEST.json`. The expected gate result is explained in `fixtures/oracle/calculations.md`.
 
 ## Commits
 

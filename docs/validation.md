@@ -26,7 +26,7 @@ Headline pairs, all from recorded outputs:
 | claude-instant-v1 to gpt-4-0613 | block | 6 | 25 | 1 (19 cases better overall) |
 | claude-instant-v1 to claude-instant-1.2 | pass | 0 | 0 | 0 (40 continuously failing) |
 
-Not measured: the extraction rule was checked against HELM's scoring, not against a human reading of each completion. Timeouts and provider errors do not occur in the HELM recordings (19 completions are empty strings and are scored as failing answers); the timeout and missing-recording paths are exercised on damaged copies of the data and are labelled as such in the demo.
+Not measured: the extraction rule was checked against HELM's scoring, not against a human reading of each completion. Timeouts and provider errors do not occur in the HELM recordings; the timeout and missing-recording paths are exercised on damaged copies of the data and are labelled as such in the demo.
 
 ## Part B: engine test vectors (hand-written)
 
