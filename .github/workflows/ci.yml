@@ -3,8 +3,6 @@ name: ci
 on:
   pull_request:
   push:
-    branches:
-      - main
 
 permissions:
   contents: read
@@ -13,31 +11,50 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        # actions/checkout v7.0.1
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-      - name: Setup Node.js
-        # actions/setup-node v7.1.0
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            demo/package-lock.json
 
       - name: Install
-        run: npm ci
+        run: |
+          npm ci
+          npm --prefix demo ci
 
-      - name: Check formatting
-        run: npm run format:check
+      - name: Lint
+        run: npm run lint
 
       - name: Typecheck
         run: npm run typecheck
 
-      - name: Test
-        run: npm test
+      - name: Test with coverage
+        run: |
+          npm run test:coverage
+          echo "### Line coverage: $(jq -r .total.lines.pct coverage/coverage-summary.json)%" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Demo
-        run: npm run demo
+      - name: Verify the recorded data against the pinned checksums and rebuild the bundle
+        run: npm run fetch-data:check
+
+      - name: Run the CLI demo
+        run: npm run demo:cli
+
+      - name: Build the demo site
+        run: npm run demo:build
+
+      - name: Install the browser for the end-to-end tests
+        run: npx --prefix demo playwright install --with-deps chromium
+
+      - name: End-to-end tests against the local build
+        run: npm run e2e
 
       - name: Upload reports
         # actions/upload-artifact v7.0.2

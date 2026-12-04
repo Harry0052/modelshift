@@ -1,0 +1,66 @@
+name: release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            demo/package-lock.json
+
+      - name: Install, test and build
+        run: |
+          npm ci
+          npm --prefix demo ci
+          npm run lint
+          npm test
+          npm run demo:build
+
+      - name: Build the release artifacts
+        run: |
+          mkdir release-artifacts
+          npm pack --pack-destination release-artifacts
+          tar -czf release-artifacts/modelshift-demo-site.tar.gz -C demo/dist .
+          cp data/bundle/helm-lite.json release-artifacts/helm-lite-bundle.json
+          (cd release-artifacts && sha256sum -- * > SHA256SUMS)
+
+      - name: Check that the tag matches the project version
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          test "$version" = "$(jq -r .version package.json)" || { echo "::error::tag $version does not match package.json"; exit 1; }
+          echo "Releasing $version"
+
+      - name: Extract the release notes from CHANGELOG.md
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" '
+            index($0, "## ") == 1 { if (found) exit; if (index($0, v)) { found = 1; next } }
+            found { print }
+          ' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          test -s "$RUNNER_TEMP/notes.md" || { echo "::error::CHANGELOG.md has no entry for $version"; exit 1; }
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" \
+            --notes-file "$RUNNER_TEMP/notes.md" release-artifacts/*
