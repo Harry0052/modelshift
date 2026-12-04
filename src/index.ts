@@ -7,3 +7,4 @@ export type { LoadOptions } from "./load.js";
 export type { ValidationReport } from "./types.js";
 export { compareBundle, hashInput, suiteFromBundle } from "./bundle.js";
 export type { Bundle, BundleCase, BundleModel, BundleOptions, Transform } from "./bundle.js";
+export { escapeHtml, renderCiSummary, renderHtml, renderSummary } from "./render.js";
