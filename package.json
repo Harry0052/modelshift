@@ -41,7 +41,7 @@
     "notices": "node scripts/third-party-notices.mjs > THIRD_PARTY_NOTICES.md"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "ajv": "8.20.0"
   },
   "devDependencies": {
